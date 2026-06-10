@@ -1,4 +1,1 @@
-Вставьте сюда ссылку на открытый GitHub-репозиторий после загрузки проекта.
-
-Пример:
-https://github.com/your-login/node-task
+https://github.com/vadimeremin045-cloud/1-
